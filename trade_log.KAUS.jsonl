@@ -2122,3 +2122,4 @@
 {"ts": "2026-11-28T20:11:40.955642+00:00", "kind": "skip", "variable": "high", "reason": "max_open_per_variable", "mode": "shadow"}
 {"ts": "2026-11-28T20:11:44.049629+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTAUS-26NOV28-B38.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
 {"ts": "2026-11-28T20:17:56.404937+00:00", "kind": "exit", "ticker": "KXHIGHAUS-26NOV28-B73.5", "side": "yes", "count": 1, "reason": "reversal: target moved to KXHIGHAUS-26NOV28-B75.5", "mode": "shadow", "variable": "high", "exit_price": 0.46, "pnl": -0.11}
+{"ts": "2026-11-28T20:17:59.482884+00:00", "kind": "entry", "ticker": "KXHIGHAUS-26NOV28-B75.5", "side": "yes", "count": 1, "entry_ask": 0.49, "stake": 0.49, "mode": "shadow", "variable": "high", "day": "2026-11-28", "floor": 75, "cap": 76, "label": "75\u00b0 to 76\u00b0"}
