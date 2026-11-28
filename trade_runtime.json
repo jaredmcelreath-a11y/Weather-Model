@@ -1,16 +1,5 @@
 {
   "entries": {
-    "KXHIGHTDAL-26NOV28-B70.5": {
-      "cap": 71,
-      "count": 1,
-      "day": "2026-11-28",
-      "entry_ask": 0.89,
-      "floor": 70,
-      "label": "70\u00b0 to 71\u00b0",
-      "side": "yes",
-      "ts": "2026-11-28T14:51:14.629870-06:00",
-      "variable": "high"
-    },
     "KXLOWTDAL-26NOV28-B45.5": {
       "cap": 46,
       "count": 1,
