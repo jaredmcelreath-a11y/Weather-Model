@@ -3262,3 +3262,4 @@
 {"ts": "2026-11-29T12:01:28.100754+00:00", "kind": "skip", "variable": "high", "reason": "resolved 16% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26NOV29-B63.5"}
 {"ts": "2026-11-29T12:01:29.765816+00:00", "kind": "skip", "variable": "low", "reason": "resolved 68% < 70%", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26NOV29-B41.5"}
 {"ts": "2026-11-29T12:11:24.517320+00:00", "kind": "skip", "variable": "high", "reason": "resolved 16% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26NOV29-B63.5"}
+{"ts": "2026-11-29T12:11:25.965299+00:00", "kind": "skip", "variable": "low", "reason": "low still forming", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26NOV29-B41.5"}
