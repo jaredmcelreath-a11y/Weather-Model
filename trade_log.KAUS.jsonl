@@ -2306,3 +2306,4 @@
 {"ts": "2026-11-29T20:21:54.597254+00:00", "kind": "hold", "ticker": "KXHIGHAUS-26NOV29-B64.5", "variable": "high", "side": "yes", "count": 1, "entry_ask": 0.6, "current_ask": 0.92, "current_bid": 0.89, "stop_at": 0.4, "target_ticker": "KXHIGHAUS-26NOV29-B64.5", "mode": "shadow"}
 {"ts": "2026-11-29T20:21:56.473350+00:00", "kind": "skip", "variable": "high", "reason": "max_open_per_variable", "mode": "shadow"}
 {"ts": "2026-11-29T20:21:58.313666+00:00", "kind": "skip", "variable": "low", "reason": "front risk widened", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26NOV29-B43.5"}
+{"ts": "2026-11-29T20:31:31.331808+00:00", "kind": "hold", "ticker": "KXHIGHAUS-26NOV29-B64.5", "variable": "high", "side": "yes", "count": 1, "entry_ask": 0.6, "current_ask": 0.94, "current_bid": 0.92, "stop_at": 0.4, "target_ticker": "KXHIGHAUS-26NOV29-B64.5", "mode": "shadow"}
