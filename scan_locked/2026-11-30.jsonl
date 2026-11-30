@@ -1,0 +1,1 @@
+{"ts": "2026-11-30T08:32:27.522146Z", "series": "KXLOWTDEN", "variable": "low", "ticker": "KXLOWTDEN-26NOV30-B26.5", "floor": 26, "cap": 27, "strike_type": "between", "label": "26\u00b0 to 27\u00b0", "side": "YES", "price": 0.86, "yes_bid": 0.36, "volume": 313.8, "reference": 26.6, "margin": 5.0, "kind": "guarded", "hours_to_close": 23.46, "storm": 0}
