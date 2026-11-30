@@ -1,3 +1,15 @@
 {
-  "entries": {}
+  "entries": {
+    "KXLOWTDAL-26NOV30-B34.5": {
+      "cap": 35,
+      "count": 1,
+      "day": "2026-11-30",
+      "entry_ask": 0.93,
+      "floor": 34,
+      "label": "34\u00b0 to 35\u00b0",
+      "side": "yes",
+      "ts": "2026-11-30T08:41:21.092347-06:00",
+      "variable": "low"
+    }
+  }
 }
