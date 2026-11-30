@@ -3418,3 +3418,4 @@
 {"ts": "2026-11-30T00:42:43.004850+00:00", "kind": "skip", "variable": "low", "reason": "front risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26NOV29-B43.5"}
 {"ts": "2026-11-30T00:51:45.705494+00:00", "kind": "skip", "variable": "high", "reason": "model 64.4 vs market 65.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26NOV29-B65.5"}
 {"ts": "2026-11-30T00:51:47.456919+00:00", "kind": "skip", "variable": "low", "reason": "front risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26NOV29-B43.5"}
+{"ts": "2026-11-30T01:03:59.112631+00:00", "kind": "skip", "variable": "high", "reason": "model 64.4 vs market 65.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26NOV29-B65.5"}
