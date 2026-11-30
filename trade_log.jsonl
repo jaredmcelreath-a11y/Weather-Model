@@ -3458,3 +3458,4 @@
 {"ts": "2026-11-30T13:51:34.873217+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTDAL-26NOV30-B34.5", "reason": "yes price 0.98 outside [0.1,0.92)", "mode": "shadow"}
 {"ts": "2026-11-30T14:01:32.944300+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26NOV30-B62.5"}
 {"ts": "2026-11-30T14:01:34.990701+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTDAL-26NOV30-B34.5", "reason": "yes price 0.93 outside [0.1,0.92)", "mode": "shadow"}
+{"ts": "2026-11-30T14:11:21.804906+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26NOV30-B62.5"}
