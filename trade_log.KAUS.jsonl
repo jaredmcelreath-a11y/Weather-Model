@@ -2674,3 +2674,4 @@
 {"ts": "2026-12-01T20:21:55.434596+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTAUS-26DEC01-B35.5", "reason": "yes price 0.01 outside [0.1,0.92)", "mode": "shadow"}
 {"ts": "2026-12-01T20:41:53.234146+00:00", "kind": "skip", "variable": "high", "reason": "model 74.4 vs market 75.59 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC01-B75.5"}
 {"ts": "2026-12-01T20:41:55.561486+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTAUS-26DEC01-B35.5", "reason": "yes price 0.01 outside [0.1,0.92)", "mode": "shadow"}
+{"ts": "2026-12-01T20:51:50.822375+00:00", "kind": "skip", "variable": "high", "reason": "model 73.9 vs market 75.59 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC01-B75.5"}
