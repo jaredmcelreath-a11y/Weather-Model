@@ -1,0 +1,75 @@
+{
+  "computed": "2026-12-05T16:01:14",
+  "window_days": 45,
+  "n_days": 46,
+  "bias": {
+    "deterministic": {
+      "high": -0.19,
+      "low": 1.94
+    },
+    "ensemble": {
+      "high": -0.19,
+      "low": 1.94
+    },
+    "nws": {
+      "high": 0.0,
+      "low": 0.0
+    }
+  },
+  "sigma": {
+    "high": 0.98,
+    "low": 1.73,
+    "by_lead": {
+      "24": {
+        "high": 2.2,
+        "low": 2.08
+      },
+      "0": {
+        "high": 1.01,
+        "low": 0.84
+      }
+    }
+  },
+  "weights": {
+    "high": {
+      "det_ecmwf_ifs025": 0.15313333274795607,
+      "det_gem_seamless": 0.15478823467430644,
+      "det_gfs_hrrr": 0.19484827440871855,
+      "det_gfs_seamless": 0.19484827440871855,
+      "det_icon_seamless": 0.16551199915705675,
+      "ensemble_mean": 0.13686988460324367
+    },
+    "low": {
+      "det_ecmwf_ifs025": 0.15777410755429497,
+      "det_gem_seamless": 0.19464497855287674,
+      "det_gfs_hrrr": 0.17565089349300128,
+      "det_gfs_seamless": 0.17565089349300128,
+      "det_icon_seamless": 0.15902502768995505,
+      "ensemble_mean": 0.13725409921687085
+    }
+  },
+  "cooling": {
+    "cloud_thresh": 30,
+    "wind_thresh": 10,
+    "n_clear_calm": 19,
+    "low_offset": 0.68
+  },
+  "settlement_offset": {
+    "high": 0.57,
+    "low": -0.85,
+    "high_std": 0.58,
+    "low_std": 0.83,
+    "n_days": 46
+  },
+  "bias_correction": {
+    "by_lead": {
+      "24": {
+        "high": -0.51,
+        "low": 0.76
+      },
+      "0": {
+        "high": -0.17
+      }
+    }
+  }
+}
