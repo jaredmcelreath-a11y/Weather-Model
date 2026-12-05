@@ -4335,3 +4335,4 @@
 {"ts": "2026-12-05T13:21:20.132926+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC05-B79.5"}
 {"ts": "2026-12-05T13:21:22.514087+00:00", "kind": "skip", "variable": "low", "reason": "convective risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC05-B57.5"}
 {"ts": "2026-12-05T13:31:21.749686+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC05-B79.5"}
+{"ts": "2026-12-05T13:31:23.520051+00:00", "kind": "skip", "variable": "low", "reason": "convective risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC05-B57.5"}
