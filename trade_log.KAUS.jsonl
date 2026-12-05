@@ -3429,3 +3429,4 @@
 {"ts": "2026-12-05T22:11:52.582022+00:00", "kind": "skip", "variable": "low", "reason": "model 72.0 vs market 69.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26DEC05-B68.5"}
 {"ts": "2026-12-05T22:21:56.325037+00:00", "kind": "exit", "ticker": "KXHIGHAUS-26DEC05-B83.5", "side": "yes", "count": 1, "reason": "stop-loss: ask 0.01 <= entry 0.73 - 0.20", "mode": "shadow", "variable": "high", "exit_price": 0.01, "pnl": -0.72}
 {"ts": "2026-12-05T22:21:58.201158+00:00", "kind": "hold", "ticker": "KXLOWTAUS-26DEC05-B68.5", "variable": "low", "side": "yes", "count": 1, "entry_ask": 0.13, "current_ask": 0.02, "current_bid": 0.01, "stop_at": -0.07, "target_ticker": null, "mode": "shadow"}
+{"ts": "2026-12-05T22:22:00.413032+00:00", "kind": "skip", "variable": "high", "reason": "model 84.2 vs market 85.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC05-B85.5"}
