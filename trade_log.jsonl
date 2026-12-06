@@ -4565,3 +4565,4 @@
 {"ts": "2026-12-06T17:41:45.490077+00:00", "kind": "skip", "variable": "high", "ticker": "KXHIGHTDAL-26DEC06-B71.5", "reason": "yes price 0.01 outside [0.1,0.92)", "mode": "shadow"}
 {"ts": "2026-12-06T17:41:47.591030+00:00", "kind": "skip", "variable": "low", "reason": "front risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC06-B49.5"}
 {"ts": "2026-12-06T17:51:36.389097+00:00", "kind": "skip", "variable": "high", "reason": "model 73.8 vs market 72.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC06-B71.5"}
+{"ts": "2026-12-06T17:51:38.724736+00:00", "kind": "skip", "variable": "low", "reason": "front risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC06-B49.5"}
