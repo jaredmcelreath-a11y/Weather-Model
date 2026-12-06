@@ -4466,3 +4466,4 @@
 {"ts": "2026-12-05T23:51:31.061691+00:00", "kind": "skip", "variable": "low", "reason": "convective risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC05-B57.5"}
 {"ts": "2026-12-06T00:02:05.937098+00:00", "kind": "skip", "variable": "high", "reason": "model 82.9 vs market 80.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC05-B79.5"}
 {"ts": "2026-12-06T00:02:08.021724+00:00", "kind": "skip", "variable": "low", "reason": "convective risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC05-B57.5"}
+{"ts": "2026-12-06T00:11:29.678276+00:00", "kind": "skip", "variable": "high", "reason": "model 82.9 vs market 80.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC05-B79.5"}
