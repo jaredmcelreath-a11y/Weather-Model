@@ -4493,3 +4493,4 @@
 {"ts": "2026-12-06T01:51:19.293599+00:00", "kind": "skip", "variable": "high", "reason": "model 82.9 vs market 80.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC05-B79.5"}
 {"ts": "2026-12-06T01:51:21.117237+00:00", "kind": "skip", "variable": "low", "reason": "convective risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC05-B57.5"}
 {"ts": "2026-12-06T12:01:37.091887+00:00", "kind": "skip", "variable": "high", "reason": "model 73.8 vs market 72.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC06-B71.5"}
+{"ts": "2026-12-06T12:01:39.385124+00:00", "kind": "skip", "variable": "low", "reason": "resolved 67% < 70%", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC06-B49.5"}
