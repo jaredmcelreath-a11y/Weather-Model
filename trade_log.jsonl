@@ -4887,3 +4887,4 @@
 {"ts": "2026-12-08T19:01:39.412185+00:00", "kind": "hold", "ticker": "KXHIGHTDAL-26DEC08-B59.5", "variable": "high", "side": "yes", "count": 1, "entry_ask": 0.78, "current_ask": 0.74, "current_bid": 0.67, "stop_at": 0.58, "target_ticker": null, "mode": "shadow"}
 {"ts": "2026-12-08T19:01:41.892572+00:00", "kind": "skip", "variable": "high", "reason": "model 57.1 vs market 58.92 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC08-B59.5"}
 {"ts": "2026-12-08T19:01:44.010759+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTDAL-26DEC08-B34.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
+{"ts": "2026-12-08T19:11:20.204879+00:00", "kind": "hold", "ticker": "KXHIGHTDAL-26DEC08-B59.5", "variable": "high", "side": "yes", "count": 1, "entry_ask": 0.78, "current_ask": 0.8, "current_bid": 0.75, "stop_at": 0.58, "target_ticker": null, "mode": "shadow"}
