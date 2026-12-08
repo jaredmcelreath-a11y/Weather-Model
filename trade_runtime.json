@@ -1,3 +1,15 @@
 {
-  "entries": {}
+  "entries": {
+    "KXHIGHTDAL-26DEC08-B59.5": {
+      "cap": 60,
+      "count": 1,
+      "day": "2026-12-08",
+      "entry_ask": 0.78,
+      "floor": 59,
+      "label": "59\u00b0 to 60\u00b0",
+      "side": "yes",
+      "ts": "2026-12-08T12:31:20.127784-06:00",
+      "variable": "high"
+    }
+  }
 }
