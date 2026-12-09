@@ -4085,3 +4085,4 @@
 {"ts": "2026-12-09T21:11:53.381515+00:00", "kind": "skip", "variable": "low", "reason": "front risk widened", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26DEC09-B43.5"}
 {"ts": "2026-12-09T21:21:46.544331+00:00", "kind": "skip", "variable": "high", "reason": "resolved 68% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC09-B65.5"}
 {"ts": "2026-12-09T21:21:48.474555+00:00", "kind": "skip", "variable": "low", "reason": "front risk widened", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26DEC09-B43.5"}
+{"ts": "2026-12-09T21:31:56.076146+00:00", "kind": "entry", "ticker": "KXHIGHAUS-26DEC09-B67.5", "side": "yes", "count": 1, "entry_ask": 0.63, "stake": 0.63, "mode": "shadow", "variable": "high", "day": "2026-12-09", "floor": 67, "cap": 68, "label": "67\u00b0 to 68\u00b0"}
