@@ -5219,3 +5219,4 @@
 {"ts": "2026-12-10T01:51:37.942682+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTDAL-26DEC09-B40.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
 {"ts": "2026-12-10T12:01:41.170954+00:00", "kind": "exit", "ticker": "KXHIGHTDAL-26DEC09-B64.5", "side": "yes", "count": 1, "variable": "high", "reason": "settled won (high 65)", "exit_price": 1.0, "pnl": 0.11, "mode": "shadow"}
 {"ts": "2026-12-10T12:01:44.133174+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC10-B63.5"}
+{"ts": "2026-12-10T12:01:46.831467+00:00", "kind": "skip", "variable": "low", "reason": "low still forming", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC10-B43.5"}
