@@ -4391,3 +4391,4 @@
 {"ts": "2026-12-11T12:01:57.920613+00:00", "kind": "exit", "ticker": "KXLOWTAUS-26DEC10-B35.5", "side": "yes", "count": 1, "variable": "low", "reason": "settled won (low 36)", "exit_price": 1.0, "pnl": 0.16, "mode": "shadow"}
 {"ts": "2026-12-11T12:02:00.053288+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC11-B69.5"}
 {"ts": "2026-12-11T12:02:02.140948+00:00", "kind": "skip", "variable": "low", "reason": "low still forming", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26DEC11-B30.5"}
+{"ts": "2026-12-11T12:12:11.636392+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC11-B69.5"}
