@@ -4490,3 +4490,4 @@
 {"ts": "2026-12-11T20:51:55.948996+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTAUS-26DEC11-B30.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
 {"ts": "2026-12-11T21:01:57.046015+00:00", "kind": "skip", "variable": "high", "reason": "model 69.6 vs market 71.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC11-B71.5"}
 {"ts": "2026-12-11T21:01:59.347688+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTAUS-26DEC11-B30.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
+{"ts": "2026-12-11T21:11:38.327605+00:00", "kind": "skip", "variable": "high", "reason": "model 69.8 vs market 71.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC11-B71.5"}
