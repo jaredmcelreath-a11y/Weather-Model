@@ -4642,3 +4642,4 @@
 {"ts": "2026-12-12T20:11:28.482648+00:00", "kind": "skip", "variable": "high", "ticker": "KXHIGHAUS-26DEC12-B78.5", "reason": "yes price 0.92 outside [0.1,0.92)", "mode": "shadow"}
 {"ts": "2026-12-12T20:11:30.622039+00:00", "kind": "skip", "variable": "low", "reason": "model 51.1 vs market 46.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26DEC12-B47.5"}
 {"ts": "2026-12-12T20:21:35.157503+00:00", "kind": "entry", "ticker": "KXHIGHAUS-26DEC12-B78.5", "side": "yes", "count": 1, "entry_ask": 0.92, "stake": 0.92, "mode": "shadow", "variable": "high", "day": "2026-12-12", "floor": 78, "cap": 79, "label": "78\u00b0 to 79\u00b0"}
+{"ts": "2026-12-12T20:21:37.139590+00:00", "kind": "skip", "variable": "low", "reason": "model 51.1 vs market 46.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26DEC12-B47.5"}
