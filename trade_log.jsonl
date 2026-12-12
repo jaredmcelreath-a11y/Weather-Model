@@ -123,3 +123,4 @@
 {"ts": "2026-12-12T19:51:41.346286+00:00", "kind": "skip", "variable": "low", "reason": "front risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC12-B49.5"}
 {"ts": "2026-12-12T20:01:47.564860+00:00", "kind": "exit", "ticker": "KXHIGHTDAL-26DEC12-B74.5", "side": "yes", "count": 1, "reason": "stop-loss: ask 0.47 <= entry 0.67 - 0.20", "mode": "shadow", "variable": "high", "exit_price": 0.39, "pnl": -0.28}
 {"ts": "2026-12-12T20:01:49.009925+00:00", "kind": "skip", "variable": "high", "reason": "model 74.0 vs market 75.6 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC12-B76.5"}
+{"ts": "2026-12-12T20:01:50.482080+00:00", "kind": "skip", "variable": "low", "reason": "front risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC12-B49.5"}
