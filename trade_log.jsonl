@@ -107,3 +107,4 @@
 {"ts": "2026-12-12T18:51:28.610252+00:00", "kind": "skip", "variable": "low", "reason": "front risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC12-B49.5"}
 {"ts": "2026-12-12T19:02:05.836531+00:00", "kind": "skip", "variable": "high", "reason": "resolved 37% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC12-B76.5"}
 {"ts": "2026-12-12T19:02:07.895731+00:00", "kind": "skip", "variable": "low", "reason": "front risk widened", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC12-B49.5"}
+{"ts": "2026-12-12T19:11:24.358951+00:00", "kind": "entry", "ticker": "KXHIGHTDAL-26DEC12-B76.5", "side": "yes", "count": 1, "entry_ask": 0.61, "stake": 0.61, "mode": "shadow", "variable": "high", "day": "2026-12-12", "floor": 76, "cap": 77, "label": "76\u00b0 to 77\u00b0"}
