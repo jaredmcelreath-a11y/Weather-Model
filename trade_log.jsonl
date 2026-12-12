@@ -23,3 +23,4 @@
 {"ts": "2026-12-12T12:01:32.400584+00:00", "kind": "exit", "ticker": "KXHIGHTDAL-26DEC11-B72.5", "side": "yes", "count": 1, "variable": "high", "reason": "settled won (high 72)", "exit_price": 1.0, "pnl": 0.35, "mode": "shadow"}
 {"ts": "2026-12-12T12:01:33.655758+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC12-B76.5"}
 {"ts": "2026-12-12T12:01:34.943324+00:00", "kind": "skip", "variable": "low", "reason": "resolved 67% < 70%", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC12-B49.5"}
+{"ts": "2026-12-12T12:11:32.105020+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC12-B76.5"}
