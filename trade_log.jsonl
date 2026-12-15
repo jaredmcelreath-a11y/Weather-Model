@@ -703,3 +703,4 @@
 {"ts": "2026-12-15T20:01:52.564872+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTDAL-26DEC15-B31.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
 {"ts": "2026-12-15T20:11:40.235456+00:00", "kind": "skip", "variable": "high", "ticker": "KXHIGHTDAL-26DEC15-B56.5", "reason": "market already settled (yes 0.97/0.99)", "mode": "shadow"}
 {"ts": "2026-12-15T20:11:42.395465+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTDAL-26DEC15-B31.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
+{"ts": "2026-12-15T20:21:45.222663+00:00", "kind": "entry", "ticker": "KXHIGHTDAL-26DEC15-B56.5", "side": "yes", "count": 1, "entry_ask": 0.89, "stake": 0.89, "mode": "shadow", "variable": "high", "day": "2026-12-15", "floor": 56, "cap": 57, "label": "56\u00b0 to 57\u00b0"}
