@@ -1,0 +1,1 @@
+{"ts": "2026-12-15T15:01:48.781084Z", "series": "KXLOWTLAX", "variable": "low", "ticker": "KXLOWTLAX-26DEC15-B52.5", "floor": 52, "cap": 53, "strike_type": "between", "label": "52\u00b0 to 53\u00b0", "side": "YES", "price": 0.68, "yes_bid": 0.47, "volume": 657.04, "reference": 53.1, "margin": 6.0, "kind": "guarded", "hours_to_close": 16.95, "storm": 0}
