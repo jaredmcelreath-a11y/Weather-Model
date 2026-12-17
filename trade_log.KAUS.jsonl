@@ -49,3 +49,4 @@
 {"ts": "2026-12-17T21:02:32.526059+00:00", "kind": "hold", "ticker": "KXHIGHAUS-26DEC17-B61.5", "variable": "high", "side": "yes", "count": 1, "entry_ask": 0.91, "current_ask": 0.99, "current_bid": 0.97, "stop_at": 0.71, "target_ticker": null, "mode": "shadow"}
 {"ts": "2026-12-17T21:02:34.013036+00:00", "kind": "skip", "variable": "high", "reason": "resolved 63% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC17-B61.5"}
 {"ts": "2026-12-17T21:02:35.523642+00:00", "kind": "skip", "variable": "low", "reason": "front risk widened", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26DEC17-B35.5"}
+{"ts": "2026-12-17T21:12:23.530997+00:00", "kind": "hold", "ticker": "KXHIGHAUS-26DEC17-B61.5", "variable": "high", "side": "yes", "count": 1, "entry_ask": 0.91, "current_ask": 0.99, "current_bid": 0.97, "stop_at": 0.71, "target_ticker": null, "mode": "shadow"}
