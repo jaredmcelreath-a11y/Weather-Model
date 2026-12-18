@@ -1,0 +1,1 @@
+{"ts": "2026-12-18T15:01:39.278136Z", "series": "KXLOWTPHX", "variable": "low", "ticker": "KXLOWTPHX-26DEC18-T44", "floor": 44, "cap": null, "strike_type": "greater", "label": "45\u00b0 or above", "side": "YES", "price": 0.82, "yes_bid": 0.77, "volume": 902.23, "reference": 46.4, "margin": 5.0, "kind": "guarded", "hours_to_close": 15.96, "storm": 0}
