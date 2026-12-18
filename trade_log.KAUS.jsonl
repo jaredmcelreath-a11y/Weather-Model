@@ -238,3 +238,4 @@
 {"ts": "2026-12-18T20:32:11.761758+00:00", "kind": "skip", "variable": "high", "reason": "resolved 62% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC18-B68.5"}
 {"ts": "2026-12-18T20:32:12.945274+00:00", "kind": "skip", "variable": "low", "reason": "model 31.1 vs market 28.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26DEC18-B29.5"}
 {"ts": "2026-12-18T20:41:55.140106+00:00", "kind": "skip", "variable": "high", "reason": "resolved 64% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC18-B68.5"}
+{"ts": "2026-12-18T20:41:56.459248+00:00", "kind": "skip", "variable": "low", "reason": "model 31.1 vs market 28.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26DEC18-B29.5"}
