@@ -1,15 +1,3 @@
 {
-  "entries": {
-    "KXLOWTDAL-26DEC17-B38.5": {
-      "cap": 39,
-      "count": 1,
-      "day": "2026-12-17",
-      "entry_ask": 0.89,
-      "floor": 38,
-      "label": "38\u00b0 to 39\u00b0",
-      "side": "yes",
-      "ts": "2026-12-17T09:41:50.418750-06:00",
-      "variable": "low"
-    }
-  }
+  "entries": {}
 }
