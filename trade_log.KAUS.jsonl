@@ -305,3 +305,4 @@
 {"ts": "2026-12-19T01:51:48.907480+00:00", "kind": "skip", "variable": "low", "reason": "model 31.1 vs market 28.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26DEC18-B29.5"}
 {"ts": "2026-12-19T12:02:37.505319+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC19-B66.5"}
 {"ts": "2026-12-19T12:02:39.813619+00:00", "kind": "entry", "ticker": "KXLOWTAUS-26DEC19-B29.5", "side": "yes", "count": 1, "entry_ask": 0.81, "stake": 0.81, "mode": "shadow", "variable": "low", "day": "2026-12-19", "floor": 29, "cap": 30, "label": "29\u00b0 to 30\u00b0"}
+{"ts": "2026-12-19T12:11:51.108812+00:00", "kind": "exit", "ticker": "KXLOWTAUS-26DEC19-B29.5", "side": "yes", "count": 1, "reason": "stop-loss: ask 0.48 <= entry 0.81 - 0.20", "mode": "shadow", "variable": "low", "exit_price": 0.23, "pnl": -0.58}
