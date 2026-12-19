@@ -1510,3 +1510,4 @@
 {"ts": "2026-12-19T19:51:59.044724+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTDAL-26DEC19-B31.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
 {"ts": "2026-12-19T20:11:42.637998+00:00", "kind": "skip", "variable": "high", "reason": "resolved 66% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC19-B61.5"}
 {"ts": "2026-12-19T20:11:44.695791+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTDAL-26DEC19-B31.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
+{"ts": "2026-12-19T20:21:26.973119+00:00", "kind": "entry", "ticker": "KXHIGHTDAL-26DEC19-B61.5", "side": "yes", "count": 1, "entry_ask": 0.9, "stake": 0.9, "mode": "shadow", "variable": "high", "day": "2026-12-19", "floor": 61, "cap": 62, "label": "61\u00b0 to 62\u00b0"}
