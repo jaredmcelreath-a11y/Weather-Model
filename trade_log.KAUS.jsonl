@@ -909,3 +909,4 @@
 {"ts": "2026-12-23T12:03:14.113528+00:00", "kind": "exit", "ticker": "KXHIGHAUS-26DEC22-B74.5", "side": "yes", "count": 1, "variable": "high", "reason": "settled won (high 74)", "exit_price": 1.0, "pnl": 0.23, "mode": "shadow"}
 {"ts": "2026-12-23T12:03:15.833719+00:00", "kind": "skip", "variable": "high", "reason": "model 64.0 vs market 65.65 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC23-B65.5"}
 {"ts": "2026-12-23T12:03:17.503667+00:00", "kind": "skip", "variable": "low", "reason": "resolved 67% < 70%", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26DEC23-B36.5"}
+{"ts": "2026-12-23T12:11:53.394031+00:00", "kind": "skip", "variable": "high", "reason": "model 64.6 vs market 65.64 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC23-B65.5"}
