@@ -1,3 +1,15 @@
 {
-  "entries": {}
+  "entries": {
+    "KXLOWTDAL-26DEC24-B29.5": {
+      "cap": 30,
+      "count": 1,
+      "day": "2026-12-24",
+      "entry_ask": 0.89,
+      "floor": 29,
+      "label": "29\u00b0 to 30\u00b0",
+      "side": "yes",
+      "ts": "2026-12-24T11:31:32.422417-06:00",
+      "variable": "low"
+    }
+  }
 }
