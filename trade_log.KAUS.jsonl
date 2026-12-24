@@ -1082,3 +1082,4 @@
 {"ts": "2026-12-24T12:33:09.409373+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC24-B54.5"}
 {"ts": "2026-12-24T12:33:11.407324+00:00", "kind": "skip", "variable": "low", "reason": "low still forming", "mode": "shadow", "intent_ticker": "KXLOWTAUS-26DEC24-B25.5"}
 {"ts": "2026-12-24T12:41:51.475277+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHAUS-26DEC24-B54.5"}
+{"ts": "2026-12-24T12:41:54.154861+00:00", "kind": "entry", "ticker": "KXLOWTAUS-26DEC24-B25.5", "side": "yes", "count": 1, "entry_ask": 0.34, "stake": 0.34, "mode": "shadow", "variable": "low", "day": "2026-12-24", "floor": 25, "cap": 26, "label": "25\u00b0 to 26\u00b0"}
