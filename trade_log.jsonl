@@ -2509,3 +2509,4 @@
 {"ts": "2026-12-25T18:31:38.198741+00:00", "kind": "skip", "variable": "high", "reason": "resolved 9% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC25-B61.5"}
 {"ts": "2026-12-25T18:31:39.673384+00:00", "kind": "skip", "variable": "low", "reason": "model 30.0 vs market 28.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC25-B28.5"}
 {"ts": "2026-12-25T18:42:12.414268+00:00", "kind": "skip", "variable": "high", "reason": "resolved 12% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC25-B61.5"}
+{"ts": "2026-12-25T18:42:14.073748+00:00", "kind": "skip", "variable": "low", "reason": "model 30.0 vs market 28.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXLOWTDAL-26DEC25-B28.5"}
