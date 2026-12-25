@@ -1,16 +1,5 @@
 {
   "entries": {
-    "KXHIGHTDAL-26DEC24-B47.5": {
-      "cap": 48,
-      "count": 1,
-      "day": "2026-12-24",
-      "entry_ask": 0.13,
-      "floor": 47,
-      "label": "47\u00b0 to 48\u00b0",
-      "side": "yes",
-      "ts": "2026-12-24T14:52:10.268690-06:00",
-      "variable": "high"
-    },
     "KXLOWTDAL-26DEC24-B29.5": {
       "cap": 30,
       "count": 1,
