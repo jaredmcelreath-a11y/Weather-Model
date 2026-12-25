@@ -1,15 +1,3 @@
 {
-  "entries": {
-    "KXLOWTAUS-26DEC24-B27.5": {
-      "cap": 28,
-      "count": 1,
-      "day": "2026-12-24",
-      "entry_ask": 0.84,
-      "floor": 27,
-      "label": "27\u00b0 to 28\u00b0",
-      "side": "yes",
-      "ts": "2026-12-24T11:34:34.625748-06:00",
-      "variable": "low"
-    }
-  }
+  "entries": {}
 }
