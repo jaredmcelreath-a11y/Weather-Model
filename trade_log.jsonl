@@ -2737,3 +2737,4 @@
 {"ts": "2026-12-26T20:12:16.075533+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTDAL-26DEC26-B43.5", "reason": "yes price 0.96 outside [0.1,0.92)", "mode": "shadow"}
 {"ts": "2026-12-26T20:26:09.204091+00:00", "kind": "exit", "ticker": "KXHIGHTDAL-26DEC26-B69.5", "side": "yes", "count": 1, "reason": "stop-loss: ask 0.01 <= entry 0.43 - 0.20", "mode": "shadow", "variable": "high", "exit_price": 0.01, "pnl": -0.42}
 {"ts": "2026-12-26T20:26:10.674217+00:00", "kind": "skip", "variable": "high", "reason": "re-entry into just-stopped bracket", "mode": "shadow"}
+{"ts": "2026-12-26T20:26:12.214971+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTDAL-26DEC26-B43.5", "reason": "yes price 0.97 outside [0.1,0.92)", "mode": "shadow"}
