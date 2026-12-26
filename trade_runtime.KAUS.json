@@ -1,3 +1,15 @@
 {
-  "entries": {}
+  "entries": {
+    "KXHIGHAUS-26DEC26-B75.5": {
+      "cap": 76,
+      "count": 1,
+      "day": "2026-12-26",
+      "entry_ask": 0.63,
+      "floor": 75,
+      "label": "75\u00b0 to 76\u00b0",
+      "side": "yes",
+      "ts": "2026-12-26T14:51:19.382514-06:00",
+      "variable": "high"
+    }
+  }
 }
