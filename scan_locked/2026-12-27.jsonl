@@ -1,0 +1,1 @@
+{"ts": "2026-12-27T13:31:55.517674Z", "series": "KXLOWTMIN", "variable": "low", "ticker": "KXLOWTMIN-26DEC27-T16", "floor": 16, "cap": null, "strike_type": "greater", "label": "17\u00b0 or above", "side": "YES", "price": 0.86, "yes_bid": 0.82, "volume": 1224.11, "reference": 19.4, "margin": 5.0, "kind": "guarded", "hours_to_close": 16.45, "storm": 0}
