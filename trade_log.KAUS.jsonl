@@ -2360,3 +2360,4 @@
 {"ts": "2026-12-30T21:04:13.075253+00:00", "kind": "hold", "ticker": "KXHIGHAUS-26DEC30-B67.5", "variable": "high", "side": "yes", "count": 1, "entry_ask": 0.84, "current_ask": 0.98, "current_bid": 0.97, "stop_at": 0.64, "target_ticker": "KXHIGHAUS-26DEC30-B67.5", "mode": "shadow"}
 {"ts": "2026-12-30T21:04:15.744349+00:00", "kind": "skip", "variable": "high", "reason": "max_open_per_variable", "mode": "shadow"}
 {"ts": "2026-12-30T21:12:26.764916+00:00", "kind": "hold", "ticker": "KXHIGHAUS-26DEC30-B67.5", "variable": "high", "side": "yes", "count": 1, "entry_ask": 0.84, "current_ask": 0.99, "current_bid": 0.98, "stop_at": 0.64, "target_ticker": "KXHIGHAUS-26DEC30-B67.5", "mode": "shadow"}
+{"ts": "2026-12-30T21:12:28.439904+00:00", "kind": "skip", "variable": "high", "reason": "max_open_per_variable", "mode": "shadow"}
