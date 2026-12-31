@@ -3792,3 +3792,4 @@
 {"ts": "2026-12-31T16:51:32.018606+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTDAL-26DEC31-B46.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
 {"ts": "2026-12-31T17:03:36.131814+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC31-B68.5"}
 {"ts": "2026-12-31T17:03:38.350640+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTDAL-26DEC31-B46.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
+{"ts": "2026-12-31T17:12:56.722902+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHTDAL-26DEC31-B68.5"}
