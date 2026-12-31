@@ -2421,3 +2421,4 @@
 {"ts": "2026-12-31T00:12:17.313289+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTAUS-26DEC30-B32.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
 {"ts": "2026-12-31T00:23:16.878549+00:00", "kind": "hold", "ticker": "KXHIGHAUS-26DEC30-B67.5", "variable": "high", "side": "yes", "count": 1, "entry_ask": 0.84, "current_ask": null, "current_bid": 0.99, "stop_at": 0.64, "target_ticker": "KXHIGHAUS-26DEC30-B67.5", "mode": "shadow"}
 {"ts": "2026-12-31T00:23:18.310733+00:00", "kind": "skip", "variable": "high", "reason": "max_open_per_variable", "mode": "shadow"}
+{"ts": "2026-12-31T00:23:19.778659+00:00", "kind": "skip", "variable": "low", "ticker": "KXLOWTAUS-26DEC30-B32.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
