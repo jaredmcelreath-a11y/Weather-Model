@@ -2787,3 +2787,4 @@
 {"ts": "2027-01-02T01:52:43.938640+00:00", "kind": "skip", "variable": "low", "reason": "model 61.9 vs market 57.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXLOWTAUS-27JAN01-B57.5"}
 {"ts": "2027-01-02T01:58:59.423968+00:00", "kind": "skip", "variable": "high", "ticker": "KXHIGHAUS-27JAN01-B80.5", "reason": "market already settled (yes 0.99/1.00)", "mode": "shadow"}
 {"ts": "2027-01-02T01:59:01.070514+00:00", "kind": "skip", "variable": "low", "reason": "model 61.9 vs market 57.5 disagree > 1.0\u00b0F", "mode": "shadow", "intent_ticker": "KXLOWTAUS-27JAN01-B57.5"}
+{"ts": "2027-01-02T12:03:04.262098+00:00", "kind": "skip", "variable": "high", "reason": "resolved 0% < 70%", "mode": "shadow", "intent_ticker": "KXHIGHAUS-27JAN02-B79.5"}
